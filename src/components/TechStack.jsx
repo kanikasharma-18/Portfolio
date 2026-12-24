@@ -6,7 +6,7 @@ import {
 } from 'react-icons/fa';
 import { 
   SiNextdotjs, SiJavascript, SiTailwindcss, SiGo, 
-  SiN8N
+  SiN8N, SiMongodb, SiPostgresql, SiElectron
 } from 'react-icons/si';
 import LogoLoop from './LogoLoop';
 
@@ -22,6 +22,8 @@ const SiCanva = (props) => (
 const TECH_DATA = {
   frontend: [
     { name: 'React', icon: FaReact, colorClass: 'text-cyan-400', hoverClass: 'hover:border-cyan-500/30 hover:bg-cyan-500/5 hover:text-cyan-400' },
+    { name: 'React Native', icon: FaReact, colorClass: 'text-cyan-400', hoverClass: 'hover:border-cyan-500/30 hover:bg-cyan-500/5 hover:text-cyan-400' },
+    { name: 'Electron.js', icon: SiElectron, colorClass: 'text-cyan-400', hoverClass: 'hover:border-cyan-500/30 hover:bg-cyan-500/5 hover:text-cyan-400' },
     { name: 'Next.js', icon: SiNextdotjs, colorClass: 'text-slate-100', hoverClass: 'hover:border-slate-300/30 hover:bg-slate-300/5 hover:text-slate-100' },
     { name: 'HTML5', icon: FaHtml5, colorClass: 'text-orange-500', hoverClass: 'hover:border-orange-500/30 hover:bg-orange-500/5 hover:text-orange-500' },
     { name: 'CSS3', icon: FaCss3Alt, colorClass: 'text-blue-500', hoverClass: 'hover:border-blue-500/30 hover:bg-blue-500/5 hover:text-blue-500' },
@@ -30,12 +32,17 @@ const TECH_DATA = {
   ],
   backend: [
     { name: 'Node.js', icon: FaNodeJs, colorClass: 'text-green-500', hoverClass: 'hover:border-green-500/30 hover:bg-green-500/5 hover:text-green-500' },
+    { name: 'MongoDB', icon: SiMongodb, colorClass: 'text-green-500', hoverClass: 'hover:border-green-500/30 hover:bg-green-500/5 hover:text-green-500' },
+    { name: 'PostgreSQL', icon: SiPostgresql, colorClass: 'text-sky-400', hoverClass: 'hover:border-sky-500/30 hover:bg-sky-500/5 hover:text-sky-400' },
     { name: 'Golang', icon: SiGo, colorClass: 'text-sky-400', hoverClass: 'hover:border-sky-400/30 hover:bg-sky-400/5 hover:text-sky-400' }
   ],
   languages: [
     { name: 'Python', icon: FaPython, colorClass: 'text-yellow-500', hoverClass: 'hover:border-yellow-500/30 hover:bg-yellow-500/5 hover:text-yellow-500' },
     { name: 'JavaScript', icon: SiJavascript, colorClass: 'text-yellow-400', hoverClass: 'hover:border-yellow-500/30 hover:bg-yellow-500/5 hover:text-yellow-400' },
     { name: 'Go', icon: SiGo, colorClass: 'text-sky-400', hoverClass: 'hover:border-sky-400/30 hover:bg-sky-400/5 hover:text-sky-400' }
+  ],
+  algorithms: [
+    { name: 'Data Structures & Algorithms (DSA)', icon: FaCode, colorClass: 'text-blue-400', hoverClass: 'hover:border-blue-500/30 hover:bg-blue-500/5 hover:text-blue-400' }
   ],
   tools: [
     { name: 'Docker', icon: FaDocker, colorClass: 'text-blue-400', hoverClass: 'hover:border-blue-500/30 hover:bg-blue-500/5 hover:text-blue-400' },
@@ -71,6 +78,13 @@ const CATEGORIES = [
     description: 'Writing clean, efficient, and multi-paradigm software solutions.',
     icon: FaCode,
     skills: TECH_DATA.languages
+  },
+  {
+    id: 'algorithms',
+    title: 'Algorithms',
+    description: 'Applying data structures and algorithms to solve problems efficiently.',
+    icon: FaCode,
+    skills: TECH_DATA.algorithms
   },
   {
     id: 'tools',
@@ -111,7 +125,12 @@ export function TechStack() {
     { name: 'GitHub', icon: FaGithub, colorClass: 'text-white' },
     { name: 'HTML5', icon: FaHtml5, colorClass: 'text-orange-500' },
     { name: 'CSS3', icon: FaCss3Alt, colorClass: 'text-blue-500' },
-    { name: 'JavaScript', icon: SiJavascript, colorClass: 'text-yellow-400' }
+    { name: 'JavaScript', icon: SiJavascript, colorClass: 'text-yellow-400' },
+    { name: 'MongoDB', icon: SiMongodb, colorClass: 'text-green-500' },
+    { name: 'PostgreSQL', icon: SiPostgresql, colorClass: 'text-sky-400' },
+    { name: 'Electron.js', icon: SiElectron, colorClass: 'text-cyan-400' },
+    { name: 'React Native', icon: FaReact, colorClass: 'text-cyan-400' },
+    { name: 'Data Structures & Algorithms (DSA)', icon: FaCode, colorClass: 'text-blue-400' }
   ];
 
   const loopLogos = tickerItems.map((item, index) => ({
