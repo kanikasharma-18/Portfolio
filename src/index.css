@@ -953,3 +953,9 @@
     border: 1px solid CanvasText;
   }
 }
+
+@media (hover: hover) and (pointer: fine) {
+  .cursor-target {
+    cursor: none;
+  }
+}

@@ -1,5 +1,6 @@
 import { useState, useRef } from "react";
 import ShapeGrid from "./components/ShapeGrid";
+import TargetCursor from "./components/TargetCursor";
 import Projects from "./components/Projects";
 import TechStack from "./components/TechStack";
 import Navbar from "./components/Navbar";
@@ -300,6 +301,7 @@ function App() {
   return (
     <div style={{ minHeight: "100vh", background: "#000", position: "relative" }}>
       <Navbar />
+      <TargetCursor spinDuration={2} hideDefaultCursor parallaxOn hoverDuration={0.2} />
 
       <div
         style={{
